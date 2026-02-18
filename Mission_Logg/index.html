@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mission Control</title>
+</head>
+<body>
+    <header>
+        <h1>The Observer: Mission to Alpha Centauri</h1>
+        <h2>Mission Status: Active</h2>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="crew.html">Crew</a></li>
+                <li><a href="status.html">Status</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <p>
+            Welcome aboard <em>The Observer</em>! Our mission is to explore the outer rim of Alpha Centauri. 
+            All communications are <strong>Classified</strong> until further notice. The crew is highly trained 
+            and prepared for extended space operations.
+        </p>
+        <figure>
+            <img src="images/rocket.jpg" alt="Spaceship launching into space" width="400">
+            <figcaption>Launch of The Observer</figcaption>
+        </figure>
+
+        <!-- Bonus Contact Form -->
+        <section>
+            <h2>Contact Mission Control</h2>
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="department">Department:</label>
+                <select id="department" name="department">
+                    <option>Engineering</option>
+                    <option>Science</option>
+                </select><br><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 <a href="https://www.nasa.gov" target="_blank">United Space Federation</a></p>
+    </footer>
+</body>
+</html>
